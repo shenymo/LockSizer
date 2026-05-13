@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LockSizer</string>
+    <string name="module_description">锁屏时间、日期与人脸识别透明度调节</string>
+    <string name="screen_title">锁屏时钟透明度</string>
+    <string name="screen_subtitle">调整锁屏时间、日期与人脸识别动画的透明度。人脸识别会跟时间走同一套颜色判断。保存后重启 SystemUI 生效。</string>
+    <string name="alpha_label">透明度</string>
+    <string name="alpha_value_format">%1$d%%</string>
+    <string name="alpha_hint" formatted="false">0% 为完全透明，100% 为完全不透明。作用范围包含时间、date_box_and_keyguard_lunar_date 和 face_animator_view。</string>
+    <string name="saved_message">已保存，重启 SystemUI 后生效</string>
+</resources>

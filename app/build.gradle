@@ -1,0 +1,31 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.flyme.locksizer"
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.flyme.locksizer"
+        minSdk 26
+        targetSdk 36
+        versionCode 2026051301
+        versionName "2026.05.13.01"
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation "io.github.libxposed:service:101.0.0"
+    compileOnly "io.github.libxposed:api:101.0.1"
+}
